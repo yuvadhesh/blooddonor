@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Donor Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🩸 Blood Donor Management</h1>
+
+<div class="container">
+
+  <form id="donorForm">
+    <input type="text" id="name" placeholder="Donor Name" required>
+    <input type="number" id="age" placeholder="Age" required>
+    <input type="text" id="blood" placeholder="Blood Group (A+, O+)" required>
+    <input type="text" id="mobile" placeholder="Mobile Number" required>
+    <input type="text" id="address" placeholder="Address" required>
+    <button type="submit">Add Donor</button>
+  </form>
+
+  <input type="text" id="search" placeholder="Search by Blood Group">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Blood</th>
+        <th>Mobile</th>
+        <th>Address</th>
+      </tr>
+    </thead>
+    <tbody id="donorList"></tbody>
+  </table>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
